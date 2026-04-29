@@ -1,0 +1,5 @@
+{
+  "title": "Kimodo",
+  "description": "[NVIDIA GPU only] Kinematic motion diffusion model for high-quality controllable human and humanoid motion generation. Recommended for Windows/Linux with CUDA-capable NVIDIA GPUs.",
+  "icon": "icon.png"
+}
